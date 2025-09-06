@@ -1,0 +1,4 @@
+administer mm dynamic registration:
+  title: 'Administer mm dynamic registration forms'
+  description: 'Create, edit and delete dynamic registration form configurations.'
+  restrict: TRUE

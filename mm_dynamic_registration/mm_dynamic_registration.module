@@ -1,0 +1,41 @@
+<?php
+
+/**
+ * @file
+ * Module file for mm_dynamic_registration.
+ *
+ * Provides dynamic registration form builder with JSON storage.
+ */
+
+/**
+ * Implements hook_help().
+ */
+function mm_dynamic_registration_help($route_name, \Drupal\Core\Routing\RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.mm_dynamic_registration':
+      return t('The <strong>Dynamic Registration</strong> module lets administrators create custom registration forms that are stored as JSON and rendered on landing pages via a block.');
+  }
+}
+
+/**
+ * Implements hook_theme().
+ *
+ * Allows custom templates if needed for form rendering.
+ */
+use Drupal\Core\Extension\ExtensionPathResolver;
+
+/**
+ * Implements hook_theme().
+ */
+function mm_dynamic_registration_theme($existing, $type, $theme, $path) {
+  // Get this module's path using the service (replacement for drupal_get_path()).
+  $module_path = \Drupal::service('extension.list.module')->getPath('mm_dynamic_registration');
+
+  return [
+    'mm_dynamic_registration_form' => [
+      'render element' => 'form',
+      'template' => 'mm-dynamic-registration-form',
+      'path' => $module_path . '/templates',
+    ],
+  ];
+}

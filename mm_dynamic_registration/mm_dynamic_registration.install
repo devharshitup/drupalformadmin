@@ -1,0 +1,49 @@
+<?php
+
+/**
+ * @file
+ * Install file for mm_dynamic_registration.
+ */
+
+use Drupal\Core\Site\Settings;
+
+/**
+ * Implements hook_schema().
+ */
+function mm_dynamic_registration_schema() {
+  $schema['mm_dynamic_registration_submissions'] = [
+    'description' => 'Stores submissions for dynamic registration forms.',
+    'fields' => [
+      'id' => [
+        'description' => 'Primary Key',
+        'type' => 'serial',
+        'not null' => TRUE,
+      ],
+      'form_id' => [
+        'description' => 'Form machine name',
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+      'data' => [
+        'description' => 'JSON payload of submission.',
+        'type' => 'text',
+        'size' => 'big',
+        'not null' => FALSE,
+      ],
+      'created' => [
+        'description' => 'Timestamp created',
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+      'form_id' => ['form_id'],
+    ],
+  ];
+
+  return $schema;
+}

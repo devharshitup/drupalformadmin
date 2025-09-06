@@ -1,0 +1,7 @@
+mm_dynamic_registration.form_config_collection:
+  path: '/admin/config/mm-dynamic-registration/forms'
+  defaults:
+    _entity_list: 'mm_dynamic_registration.form_config'
+    _title: 'Dynamic registration forms'
+  requirements:
+    _permission: 'administer mm dynamic registration'

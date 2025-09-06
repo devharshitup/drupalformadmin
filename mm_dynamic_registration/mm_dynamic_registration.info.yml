@@ -1,0 +1,7 @@
+name: Mm Dynamic Registration
+type: module
+description: 'Dynamic registration form builder stored as JSON and renderable via block.'
+core_version_requirement: ^10.0
+package: Custom
+dependencies: []
+author: Harshit Shukla

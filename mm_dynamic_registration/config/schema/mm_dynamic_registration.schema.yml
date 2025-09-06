@@ -1,0 +1,19 @@
+mm_dynamic_registration.form_config:
+  type: mapping
+  label: 'Dynamic Registration form config'
+  mapping:
+    id:
+      type: string
+      label: 'ID'
+    label:
+      type: string
+      label: 'Label'
+    json_definition:
+      type: string
+      label: 'JSON definition'
+    status:
+      type: boolean
+      label: 'Enabled'
+    changed:
+      type: integer
+      label: 'Changed'

@@ -1,0 +1,47 @@
+id: demo_form
+label: 'Demo Parent Registration'
+json_definition: >-
+  [
+    {
+      "fieldName": "first_name",
+      "fieldLabel": "Parent's First Name",
+      "helpText": "Enter your given name",
+      "fieldType": "text",
+      "required": true,
+      "defaultValue": "",
+      "showInIndividualFreebie": true,
+      "showInAllFreebie": false
+    },
+    {
+      "fieldName": "last_name",
+      "fieldLabel": "Parent's Last Name",
+      "helpText": "Enter your surname/family name",
+      "fieldType": "text",
+      "required": true,
+      "defaultValue": "",
+      "showInIndividualFreebie": true,
+      "showInAllFreebie": false
+    },
+    {
+      "fieldName": "phone",
+      "fieldLabel": "Phone (SG 8-digit)",
+      "helpText": "Enter an 8-digit Singapore number",
+      "fieldType": "text",
+      "required": true,
+      "defaultValue": "",
+      "showInIndividualFreebie": true,
+      "showInAllFreebie": false
+    },
+    {
+      "fieldName": "email",
+      "fieldLabel": "Email",
+      "helpText": "We'll use this to send confirmations",
+      "fieldType": "text",
+      "required": true,
+      "defaultValue": "",
+      "showInIndividualFreebie": true,
+      "showInAllFreebie": false
+    }
+  ]
+status: true
+changed: 0
